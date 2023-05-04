@@ -77,6 +77,3 @@ delay(500);
 
 ````
 
-# Thursday, May 4, 2023
-![unnamed](https://user-images.githubusercontent.com/131681167/236229549-9a3cceb4-fe00-4b40-a2f2-21ff2baa0e8d.jpg)
-
